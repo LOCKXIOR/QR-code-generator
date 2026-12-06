@@ -1,5 +1,5 @@
 # QR-code-generator (Qor code)
-It uses one of the tools I created for my group project "Medi-Link"
+It uses one of the tools I created for my group project "Medi-Link", I would Like to say I used AI FOR ONLY SOME OF THE DESIGNS (I did 4 presets myself, and Gemini added more)
 
 ## What do I mean by "It uses one of the tools I created for my group project" ?
 
@@ -23,7 +23,16 @@ Today, on 23/11/2026, the day following the release I added :
 - A whole new system to change the themes, it is maybe nothing... but I am really proud of it
 - A limit of caracters (2930 for elements and 100 for the name)
 
-## What's happening now ?
+Now, on 06/12/2026, I added :
+
+- A new type of error: When there are multiple links
+- New themes, again.
+- The option to choose between generating a .png or .jpeg file (It was already there inside, but I did not set it up)
+
+## How to use it ?
+
+To use it the .exe file, you should see the RELEASE of this repo. You unzip the files, Qor (the QR generator) and design (a .json for the designs).
+Do not attempt to click on "changer de designs" if the file "design" isn't in the same directory as the app will block !
 
 As you can see, I didn't use any emoji... I just don't feel like using them. 
 However, I will use a gif ! 
